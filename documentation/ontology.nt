@@ -14,7 +14,7 @@
 <http://lod.ehri-project.eu/ontology> <http://schema.org/funder> <https://oscars-project.eu/> .
 <http://lod.ehri-project.eu/ontology> <http://schema.org/funding> <https://oscars-project.eu/projects/ehri-kg-european-holocaust-research-infrastructure-knowledge-graph> .
 <http://lod.ehri-project.eu/ontology> <http://www.w3.org/2002/07/owl#priorVersion> <http://lod.ehri-project-test.eu/ontology/0.1.1> .
-<http://lod.ehri-project.eu/ontology> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.0" .
+<http://lod.ehri-project.eu/ontology> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
 <http://lod.ehri-project.eu/ontology> <http://xmlns.com/foaf/0.1/logo> <https://ehri-kg.ehri-project.eu/images/ehri-logo.svg> .
 # 
 # 
@@ -742,25 +742,25 @@ _:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #################################################################
 # 
 # 
-# http://lod.ehri-project.eu/ontology#Item
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.ica.org/standards/RiC/ontology#RecordSetType> .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/2000/01/rdf-schema#label> "item"@en .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/2000/01/rdf-schema#label> "pièce"@fr .
-<http://lod.ehri-project.eu/ontology#Item> <http://www.w3.org/2000/01/rdf-schema#label> "unidad documental simple"@es .
+# http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.ica.org/standards/RiC/ontology#RecordSetType> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/2000/01/rdf-schema#label> "item"@en .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/2000/01/rdf-schema#label> "pièce"@fr .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> <http://www.w3.org/2000/01/rdf-schema#label> "unidad documental simple"@es .
 # 
-# http://lod.ehri-project.eu/ontology#OtherLevel
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.ica.org/standards/RiC/ontology#RecordSetType> .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "autre niveau"@fr .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "other level"@en .
-<http://lod.ehri-project.eu/ontology#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "otro nivel"@es .
+# http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.ica.org/standards/RiC/ontology#RecordSetType> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "autre niveau"@fr .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "other level"@en .
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> <http://www.w3.org/2000/01/rdf-schema#label> "otro nivel"@es .
 # 
 # http://lod.ehri-project.eu/vocabularies/recordSetTypes#RecordGroup
 <http://lod.ehri-project.eu/vocabularies/recordSetTypes#RecordGroup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .

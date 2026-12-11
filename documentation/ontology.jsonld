@@ -233,7 +233,7 @@
     "@id" : "http://lod.ehri-project.eu/ontology/0.2.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.2.0"
+    "@value" : "0.2.1"
   } ],
   "http://xmlns.com/foaf/0.1/logo" : [ {
     "@id" : "https://ehri-kg.ehri-project.eu/images/ehri-logo.svg"
@@ -523,28 +523,6 @@
     "@id" : "_:genid31"
   } ]
 }, {
-  "@id" : "http://lod.ehri-project.eu/ontology#Item",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "https://www.ica.org/standards/RiC/ontology#RecordSetType" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "item"
-  }, {
-    "@language" : "fr",
-    "@value" : "pièce"
-  }, {
-    "@language" : "es",
-    "@value" : "unidad documental simple"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
-    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#topConceptOf" : [ {
-    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
-  } ]
-}, {
   "@id" : "http://lod.ehri-project.eu/ontology#MaterialScript",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -563,28 +541,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.ica.org/standards/RiC/ontology#Concept"
-  } ]
-}, {
-  "@id" : "http://lod.ehri-project.eu/ontology#OtherLevel",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "https://www.ica.org/standards/RiC/ontology#RecordSetType" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "fr",
-    "@value" : "autre niveau"
-  }, {
-    "@language" : "en",
-    "@value" : "other level"
-  }, {
-    "@language" : "es",
-    "@value" : "otro nivel"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
-    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#topConceptOf" : [ {
-    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
   } ]
 }, {
   "@id" : "http://lod.ehri-project.eu/ontology#ParallelAgentName",
@@ -1491,6 +1447,50 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ]
+}, {
+  "@id" : "http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "https://www.ica.org/standards/RiC/ontology#RecordSetType" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "item"
+  }, {
+    "@language" : "fr",
+    "@value" : "pièce"
+  }, {
+    "@language" : "es",
+    "@value" : "unidad documental simple"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf" : [ {
+    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
+  } ]
+}, {
+  "@id" : "http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "https://www.ica.org/standards/RiC/ontology#RecordSetType" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "fr",
+    "@value" : "autre niveau"
+  }, {
+    "@language" : "en",
+    "@value" : "other level"
+  }, {
+    "@language" : "es",
+    "@value" : "otro nivel"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf" : [ {
+    "@id" : "https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"
   } ]
 }, {
   "@id" : "http://lod.ehri-project.eu/vocabularies/recordSetTypes#RecordGroup",
