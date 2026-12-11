@@ -22,7 +22,7 @@
                                        <http://schema.org/funder> <https://oscars-project.eu/> ;
                                        <http://schema.org/funding> <https://oscars-project.eu/projects/ehri-kg-european-holocaust-research-infrastructure-knowledge-graph> ;
                                        owl:priorVersion <http://lod.ehri-project-test.eu/ontology/0.1.1> ;
-                                       owl:versionInfo "0.2.0" ;
+                                       owl:versionInfo "0.2.1" ;
                                        <http://xmlns.com/foaf/0.1/logo> <https://ehri-kg.ehri-project.eu/images/ehri-logo.svg> .
 
 #################################################################
@@ -751,26 +751,26 @@
 #    Individuals
 #################################################################
 
-###  http://lod.ehri-project.eu/ontology#Item
-:Item rdf:type owl:NamedIndividual ,
-               <http://www.w3.org/2004/02/skos/core#Concept> ,
-               <https://www.ica.org/standards/RiC/ontology#RecordSetType> ;
-      <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
-      <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
-      rdfs:label "item"@en ,
-                 "pièce"@fr ,
-                 "unidad documental simple"@es .
+###  http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item> rdf:type owl:NamedIndividual ,
+                                                                       <http://www.w3.org/2004/02/skos/core#Concept> ,
+                                                                       <https://www.ica.org/standards/RiC/ontology#RecordSetType> ;
+                                                              <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
+                                                              <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
+                                                              rdfs:label "item"@en ,
+                                                                         "pièce"@fr ,
+                                                                         "unidad documental simple"@es .
 
 
-###  http://lod.ehri-project.eu/ontology#OtherLevel
-:OtherLevel rdf:type owl:NamedIndividual ,
-                     <http://www.w3.org/2004/02/skos/core#Concept> ,
-                     <https://www.ica.org/standards/RiC/ontology#RecordSetType> ;
-            <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
-            <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
-            rdfs:label "autre niveau"@fr ,
-                       "other level"@en ,
-                       "otro nivel"@es .
+###  http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel
+<http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel> rdf:type owl:NamedIndividual ,
+                                                                             <http://www.w3.org/2004/02/skos/core#Concept> ,
+                                                                             <https://www.ica.org/standards/RiC/ontology#RecordSetType> ;
+                                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
+                                                                    <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> ;
+                                                                    rdfs:label "autre niveau"@fr ,
+                                                                               "other level"@en ,
+                                                                               "otro nivel"@es .
 
 
 ###  http://lod.ehri-project.eu/vocabularies/recordSetTypes#RecordGroup
