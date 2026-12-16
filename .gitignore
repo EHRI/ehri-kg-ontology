@@ -1,3 +1,5 @@
 widoco.jar
 catalog-v*.xml
 __pycache__/
+*.iml
+.idea

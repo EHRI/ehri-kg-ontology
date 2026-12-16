@@ -30,7 +30,7 @@
         <schema:funder rdf:resource="https://oscars-project.eu/"/>
         <schema:funding rdf:resource="https://oscars-project.eu/projects/ehri-kg-european-holocaust-research-infrastructure-knowledge-graph"/>
         <owl:priorVersion rdf:resource="http://lod.ehri-project-test.eu/ontology/0.1.1"/>
-        <owl:versionInfo>0.2.0</owl:versionInfo>
+        <owl:versionInfo>0.2.1</owl:versionInfo>
         <foaf:logo rdf:resource="https://ehri-kg.ehri-project.eu/images/ehri-logo.svg"/>
     </owl:Ontology>
     
@@ -1115,10 +1115,10 @@
     
 
 
-    <!-- http://lod.ehri-project.eu/ontology#Item -->
+    <!-- http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item -->
 
 
-    <owl:NamedIndividual rdf:about="http://lod.ehri-project.eu/ontology#Item">
+    <owl:NamedIndividual rdf:about="http://lod.ehri-project.eu/vocabularies/recordSetTypes#Item">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <rdf:type rdf:resource="https://www.ica.org/standards/RiC/ontology#RecordSetType"/>
         <skos:inScheme rdf:resource="https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"/>
@@ -1130,10 +1130,10 @@
     
 
 
-    <!-- http://lod.ehri-project.eu/ontology#OtherLevel -->
+    <!-- http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel -->
 
 
-    <owl:NamedIndividual rdf:about="http://lod.ehri-project.eu/ontology#OtherLevel">
+    <owl:NamedIndividual rdf:about="http://lod.ehri-project.eu/vocabularies/recordSetTypes#OtherLevel">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <rdf:type rdf:resource="https://www.ica.org/standards/RiC/ontology#RecordSetType"/>
         <skos:inScheme rdf:resource="https://www.ica.org/standards/RiC/vocabularies/recordSetTypes"/>
