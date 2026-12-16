@@ -227,10 +227,10 @@
     "@id" : "https://www.ica.org/standards/RiC/ontology/1.1"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "http://lod.ehri-project-test.eu/ontology/0.1.1"
+    "@id" : "http://lod.ehri-project.eu/ontology/0.2.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "http://lod.ehri-project.eu/ontology/0.2.0"
+    "@id" : "http://lod.ehri-project.eu/ontology/0.2.1"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
     "@value" : "0.2.1"
